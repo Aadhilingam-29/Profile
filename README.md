@@ -72,7 +72,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aadhi-lingam-b690bb315)
 [![Email](https://img.shields.io/badge/Gmail-grey?style=for-the-badge&logo=gmail)](mailto:aadhiindiran@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/Aadhilingam)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/Aadhilingam-29/Profile)
 
 ---
 
